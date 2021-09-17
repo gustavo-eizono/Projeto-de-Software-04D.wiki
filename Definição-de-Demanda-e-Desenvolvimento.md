@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/691644255915212810/888396189672800296/Definicao_de_demanda_de_desenvolvimento.jpg)
