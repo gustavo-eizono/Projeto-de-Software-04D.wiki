@@ -1,0 +1,2 @@
+Este é o nosso diagrama de caso de uso do nosso projeto e 2 casos de especificação de uso do projeto![](https://cdn.discordapp.com/attachments/829424389492834334/893484931676782632/unknown.png)
+![](https://cdn.discordapp.com/attachments/829424389492834334/893497438202126366/unknown.png)
