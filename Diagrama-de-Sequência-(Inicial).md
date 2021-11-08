@@ -1,0 +1,1 @@
+![Nosso Diagrama de Sequência:](https://media.discordapp.net/attachments/829424389492834334/907031587487629342/unknown.png)
